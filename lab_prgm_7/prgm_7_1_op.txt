@@ -1,0 +1,7 @@
+NULL <-> 50 <-> 60 <-> 70 <-> NULL
+NULL <-> 40 <-> 50 <-> 60 <-> 70 <-> NULL
+NULL <-> 40 <-> 50 <-> 60 <-> 65 <-> 70 <-> NULL
+Node 11 not found, nothing inserted
+NULL <-> 40 <-> 50 <-> 65 <-> 70 <-> NULL
+NULL <-> 50 <-> 65 <-> 70 <-> NULL
+Node 77 not found, nothing deleted

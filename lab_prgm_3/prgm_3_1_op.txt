@@ -1,0 +1,13 @@
+Inserted 5
+Inserted 15
+Inserted 25
+Inserted 35
+Queue Overflow: cannot insert 45
+Front -> [5] [15] [25] [35] <- Rear
+Deleted 5
+Deleted 15
+Front -> [25] [35] <- Rear
+Deleted 25
+Deleted 35
+Queue Underflow: cannot delete
+Queue is empty

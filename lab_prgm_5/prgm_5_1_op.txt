@@ -1,0 +1,8 @@
+3 -> 6 -> 9 -> 12 -> 15 -> 18 -> NULL
+Deleted first element 3
+6 -> 9 -> 12 -> 15 -> 18 -> NULL
+Deleted element 12
+6 -> 9 -> 15 -> 18 -> NULL
+Element 100 not found
+Deleted last element 18
+6 -> 9 -> 15 -> NULL

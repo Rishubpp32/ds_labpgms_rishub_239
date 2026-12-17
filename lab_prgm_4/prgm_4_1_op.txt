@@ -1,0 +1,6 @@
+8 -> NULL
+8 -> 16 -> NULL
+2 -> 8 -> 16 -> NULL
+2 -> 8 -> 12 -> 16 -> NULL
+Position 10 is out of range
+2 -> 8 -> 12 -> 16 -> 24 -> NULL

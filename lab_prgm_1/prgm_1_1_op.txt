@@ -1,0 +1,13 @@
+Pushed 7
+Pushed 14
+Pushed 21
+Pushed 28
+Stack Overflow: cannot push 35
+Top -> [28] [21] [14] [7] <- Bottom
+Popped 28
+Popped 21
+Top -> [14] [7] <- Bottom
+Popped 14
+Popped 7
+Stack Underflow: cannot pop
+Stack is empty

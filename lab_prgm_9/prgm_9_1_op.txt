@@ -1,0 +1,2 @@
+Number of vertices (max 20): Enter the 5 x 5 adjacency matrix:
+Source vertex: BFS traversal from vertex 0: 0 1 2 3 4 

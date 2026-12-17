@@ -1,0 +1,13 @@
+Table size m (up to 100): Number of employee records N: Enter 9 four-digit keys: 
+Address  Key
+  00     1111
+  01     2222
+  02     1234
+  03     5678
+  04     3333
+  05     7777
+  06     4567
+  07     ----
+  08     ----
+  09     4321
+  10     9876

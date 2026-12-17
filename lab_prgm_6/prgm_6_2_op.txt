@@ -1,0 +1,18 @@
+Pushed 4
+Pushed 8
+Pushed 12
+Stack: 12 -> 8 -> 4 -> NULL
+Popped 12
+Popped 8
+Popped 4
+Stack Underflow: cannot pop
+Stack: empty
+Enqueued 101
+Enqueued 202
+Enqueued 303
+Queue: 101 -> 202 -> 303 -> NULL
+Dequeued 101
+Dequeued 202
+Dequeued 303
+Queue Underflow: cannot dequeue
+Queue: empty

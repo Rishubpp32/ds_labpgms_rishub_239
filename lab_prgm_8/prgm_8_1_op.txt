@@ -1,0 +1,4 @@
+Elements inserted: 55 25 85 15 40 70 95 35 
+Inorder   : 15 25 35 40 55 70 85 95 
+Preorder  : 55 25 15 40 35 85 70 95 
+Postorder : 15 35 40 25 70 95 85 55 
